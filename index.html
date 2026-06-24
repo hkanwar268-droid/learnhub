@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LearnHub - Your Personal Study Companion</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo">📚 LearnHub</div>
+
+    <ul>
+      <li><a href="#dashboard">Home</a></li>
+      <li><a href="#tasks">Tasks</a></li>
+      <li><a href="#notes">Notes</a></li>
+      <li><a href="#timer">Timer</a></li>
+      <li><a href="#planner">Planner</a></li>
+      <li><a href="#analytics">Analytics</a></li>
+    </ul>
+
+    <button id="darkModeBtn">🌙</button>
+    <button onclick="focusMode()">🎯 Focus</button>
+  </nav>
+ 
+  
+  <!-- HERO -->
+  <section id="dashboard" class="hero">
+
+    <h1>Welcome to LearnHub</h1>
+
+    <p>
+      Stay Focused. Stay Consistent. Achieve Your Goals.
+    </p>
+
+    <div class="quote-card">
+      <h3>Daily Motivation</h3>
+      <p id="quote">
+        Success doesn't come from what you do occasionally,
+        it comes from what you do consistently.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+
+    <div class="card">
+      <h2 id="totalTasks">0</h2>
+      <p>Total Tasks</p>
+    </div>
+
+    <div class="card">
+      <h2 id="completedTasks">0</h2>
+      <p>Completed</p>
+    </div>
+
+    <div class="card">
+      <h2 id="productivity">0%</h2>
+      <p>Productivity</p>
+    </div>
+
+    <div class="card">
+      <h2 id="streakCount">0</h2>
+      <p>🔥 Study Streak</p>
+    </div>
+
+  </section>
+
+  <!-- TASK MANAGER -->
+  <section id="tasks">
+
+    <h2>✅ Task Manager</h2>
+
+    <div class="task-box">
+
+      <input
+        type="text"
+        id="taskInput"
+        placeholder="Enter a task..."
+      >
+
+      <button onclick="addTask()">
+        Add Task
+      </button>
+
+    </div>
+
+    <ul id="taskList"></ul>
+
+  </section>
+
+  <!-- NOTES -->
+  <section id="notes">
+
+    <h2>📝 Smart Notes</h2>
+
+    <textarea
+      id="noteInput"
+      placeholder="Write your notes here..."
+    ></textarea>
+
+    <button onclick="saveNote()">
+      Save Note
+    </button>
+
+    <button onclick="exportNotes()">
+  Export Notes
+</button>
+
+    <div id="notesContainer"></div>
+
+  </section>
+
+  <!-- POMODORO TIMER -->
+  <section id="timer">
+
+    <h2>⏱ Pomodoro Timer</h2>
+
+    <div class="timer-box">
+
+      <h1 id="timerDisplay">25:00</h1>
+
+      <button onclick="startTimer()">
+        Start
+      </button>
+
+      <button onclick="pauseTimer()">
+        Pause
+      </button>
+
+      <button onclick="resetTimer()">
+        Reset
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- GOALS -->
+  <section>
+
+    <h2>🎯 Daily Goals</h2>
+
+    <input
+      type="text"
+      id="goalInput"
+      placeholder="Enter today's goal"
+    >
+
+    <button onclick="saveGoal()">
+      Save Goal
+    </button>
+
+    <p id="goalText"></p>
+
+  </section>
+
+  <!-- AI STUDY PLANNER -->
+  <section id="planner">
+
+    <h2>🤖 AI Study Planner</h2>
+
+    <input
+      type="text"
+      id="subject"
+      placeholder="Subject Name"
+    >
+
+    <input
+      type="number"
+      id="hours"
+      placeholder="Study Hours"
+    >
+
+    <button onclick="generatePlan()">
+      Generate Plan
+    </button>
+
+    <div id="planOutput"></div>
+
+  </section>
+ 
+  <!-- PROGRESS BAR -->
+
+<section id="analytics">
+
+  <h2>📊 Progress Tracker</h2>
+
+  <div class="progress-container">
+      <div id="progressBar"></div>
+  </div>
+
+</section>
+
+  <!-- ACHIEVEMENTS -->
+  <section>
+
+    <h2>🏆 Achievements</h2>
+
+    <div class="badges">
+
+      <div class="badge">
+        🥇 First Task
+      </div>
+
+      <div class="badge">
+        🔥 7 Day Streak
+      </div>
+
+      <div class="badge">
+        ⭐ Productivity Master
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>
+      © 2026 LearnHub | Built for CodeStrom Hackathon
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
